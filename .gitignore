@@ -1,0 +1,29 @@
+# Fichiers compilés
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+
+# Dossiers de build
+build/
+bin/
+obj/
+out/
+
+# IDE / éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs et temporaires
+*.log
+*.tmp
