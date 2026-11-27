@@ -1,6 +1,6 @@
 #include "Etudiant.h"
 #include "Exceptions.h"
-#include <string>
+
 
 // définition de la classe Etudiant
 Etudiant::Etudiant(const std::string& matricule, const std::string& nom, const std::string& prenom, const std::string& classe){
