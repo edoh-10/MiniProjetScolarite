@@ -1,0 +1,6 @@
+MATIERE;Anglais;2.00
+MATIERE;Fran‡ais;3.00
+MATIERE;Mathematiques;4.00
+ETUDIANT;E001;Dupont;Jean;3eme
+NOTE;E001;Fran‡ais;12.00
+NOTE;E001;Mathematiques;14.50
