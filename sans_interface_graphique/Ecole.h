@@ -25,7 +25,6 @@ public:
     void ajouterEtudiant(const Etudiant& e);
     void supprimerEtudiant(const std::string& matricule);
 
-    // trouverEtudiant : deux versions (surcharge)
     const Etudiant* trouverEtudiant(const std::string& matricule) const;
     Etudiant* trouverEtudiant(const std::string& matricule);
 

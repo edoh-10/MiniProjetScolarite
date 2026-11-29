@@ -1,0 +1,7 @@
+# Hashes of file build rules.
+01a61c3f3fc79601227c1e2c9d24b3b2 CMakeFiles/core_autogen
+01a61c3f3fc79601227c1e2c9d24b3b2 CMakeFiles/scolarite-console_autogen
+01a61c3f3fc79601227c1e2c9d24b3b2 CMakeFiles/scolarite-gui_autogen
+4768b6824230250042a2b0b3c4e9e161 core_autogen/timestamp
+dda23f927ca9f321d4ef49723320ef51 scolarite-console_autogen/timestamp
+a1d65065343476eadb78e038ed22c1bb scolarite-gui_autogen/timestamp

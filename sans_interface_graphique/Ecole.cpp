@@ -6,10 +6,10 @@
 #include <iomanip>
 #include <algorithm>
 
-// ---------- Constructeur ----------
+
 Ecole::Ecole(const std::string& nomFichier) : nomFichier(nomFichier) {}
 
-// ---------- Coefficients ----------
+
 std::map<std::string, double> Ecole::coefficients() const {
     std::map<std::string, double> result;
     for (const auto& [nom, m] : matieres) {
@@ -18,14 +18,14 @@ std::map<std::string, double> Ecole::coefficients() const {
     return result;
 }
 
-// ---------- Classes ----------
+
 Classe& Ecole::getOuCreerClasse(const std::string& nom) {
     auto [it, inserted] = classes.emplace(nom, Classe(nom));
     (void)inserted;
     return it->second;
 }
 
-// ---------- Matières ----------
+
 void Ecole::ajouterMatiere(const std::string& nom, double coefficient) {
     if (matieres.find(nom) != matieres.end())
         throw AppError("Matiere deja existante: " + nom);
@@ -36,7 +36,7 @@ const std::map<std::string, Matiere>& Ecole::getMatieres() const {
     return matieres;
 }
 
-// ---------- Étudiants ----------
+
 void Ecole::ajouterEtudiant(const Etudiant& e) {
     if (trouverEtudiant(e.getMatricule()) != nullptr)
         throw AppError("Matricule deja utilise: " + e.getMatricule());
@@ -67,7 +67,7 @@ Etudiant* Ecole::trouverEtudiant(const std::string& matricule) {
     return nullptr;
 }
 
-// ---------- Notes et calculs ----------
+
 void Ecole::saisirNote(const std::string& matricule,
                        const std::string& matiere,
                        double note) {
@@ -98,7 +98,7 @@ std::vector<Etudiant> Ecole::classementClasse(const std::string& nomClasse) cons
     return it->second.classement(coefficients());
 }
 
-// ---------- Persistance ----------
+
 void Ecole::sauvegarder() const {
     std::ofstream out(nomFichier);
     if (!out) throw FichierIntrouvable(nomFichier);
@@ -136,7 +136,6 @@ void Ecole::charger() {
     matieres.clear();
     classes.clear();
 
-    // Pour gérer les notes après les étudiants (ordre du fichier)
     std::vector<std::tuple<std::string, std::string, double>> notesEnAttente;
 
     std::string ligne;
@@ -177,7 +176,6 @@ void Ecole::charger() {
     }
 }
 
-// ---------- Menu ----------
 void Ecole::menu() {
     int choix = -1;
     while (choix != 0) {
